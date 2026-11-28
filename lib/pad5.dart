@@ -25,7 +25,7 @@ class PaddingEx extends Padding {
     super.child,
   });
 
-  operator *(double scale) {
+  PaddingEx operator *(double scale) {
     return PaddingEx(
       key: key,
       padding: padding * scale,
@@ -33,7 +33,7 @@ class PaddingEx extends Padding {
     );
   }
 
-  operator +(EdgeInsets pad) {
+  PaddingEx operator +(EdgeInsets pad) {
     return PaddingEx(
       key: key,
       padding: padding.add(pad),
@@ -50,7 +50,7 @@ class SizedBoxEx extends SizedBox {
     super.child,
   });
 
-  operator *(double scale) {
+  SizedBoxEx operator *(double scale) {
     var w = width;
     var h = height;
     return SizedBoxEx(
